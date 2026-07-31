@@ -12,48 +12,36 @@ html {
 }
 
 body {
-    font-family: "Poppins", sans-serif;
-    font-weight: bold;
+    font-family: Poppins, sans-serif;
+    font-weight: 600;
     font-size: 15pt;
     background-color: black;
     color: lightpink;
+    margin: 0;
 }
 
 nav a {
     color: lightpink;
     text-decoration: none;
-    text-justify: center;
 }
 
 nav ul {
-    font-size: 16pt;
-    line-height: 2.8pt;
     display: flex;
+    flex-flow: wrap;
+    justify-content: flex-end;
     padding: 0;
     margin: 0;
-    flex-flow: wrap;
     list-style-type: none;
     gap: 14pt;
+    font-size: 16pt;
 }
 
-nav {
-    display: block;
-    position: center;
-}
-
+/* NAVBAR */
 .nav-wrap {
-    text-align: center;
-    /*   border: solid 2px red; */
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-}
-
-header {
-    display: block;
-    padding: 0;
-    margin-right: 10px;
-    margin-left: 15px;
+    display: flex;
+    justify-content: space-between;
     align-items: center;
+    padding: 10px 15px;
 }
 
 /* BUTTONS SECTION */
@@ -65,67 +53,34 @@ header {
     margin-top: 80px;
 }
 
-.link-btn {
+/* shared button styles */
+.link-btn,
+.action-btn {
+    font-family: Poppins, sans-serif;
+    font-weight: 600;
     font-size: 15pt;
     border-radius: 13pt;
     background-color: #fbd44f;
     color: black;
     text-align: center;
+    padding: 15px 30px;
+    width: fit-content;
+    /* sizes to its own text -> narrower + naturally different sizes */
+}
+
+.link-btn {
     text-decoration: none;
-    padding: 30px 60px;
+    /* it's an <a>, kill the underline */
 }
 
 .action-btn {
-    font-family: "Poppins", sans-serif;
-    font-weight: bold;
-    border-radius: 13pt;
-    background-color: #fbd44f;
-    color: black;
-    text-align: center;
-    padding: 40px 70px;
     border: none;
-    font-size: 14pt;
+    /* it's a <button>, kill the default border */
 }
-.img-container {
-    display: flex;
-    justify-content: center;
-    width: 95%;
-   
-}
-.img-container img {
-    border-radius: 20px;
-    width: 500px;
-    height: auto;
-}
+
 /* MAKING IT RESPONSIVE */
 @media (min-width: 600px) {
-    .nav-wrap {
-        gap: 15px;
-    }
-
     nav ul {
-        display: flex;
         flex-flow: row;
-        justify-content: left;
-    }
-
-    .link-btn,
-    .action-btn {
-        font-family: "Poppins", sans-serif;
-        font-weight: bold, 1600;
-        width: 75%;
-        padding: 30px 50px;
-        font-size: 20pt;
-    }
-    /*  .action-btn {
-    font-family: "Poppins", sans-serif;
-    font-weight: bold, 1600;
-    width: 75%;
-    padding: 30px 50px;
-    font-size: 20pt;
-  } */
-   img {
-        width: 100%;
-        height: auto;
     }
 }
